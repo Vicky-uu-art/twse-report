@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-16",
+  "stocks": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "close": "2020.00",
+      "volume": 41136,
+      "amount": 821.60257906,
+      "change": 20.0,
+      "change_pct": 1.0,
+      "concepts": [
+        "半導體",
+        "晶圓代工",
+        "AI晶片",
+        "CoWoS先進封裝",
+        "台灣護國神山"
+      ],
+      "rank": 1
+    },
+    {
+      "code": "2454",
+      "name": "聯發科",
+      "close": "3510.00",
+      "volume": 13228,
+      "amount": 448.49392495,
+      "change": 155.0,
+      "change_pct": 4.62,
+      "concepts": [
+        "IC設計",
+        "半導體",
+        "AI手機晶片",
+        "MediaTek"
+      ],
+      "rank": 2
+    },
+    {
+      "code": "3661",
+      "name": "世芯-KY",
+      "close": "4495.00",
+      "volume": 6904,
+      "amount": 289.75819755,
+      "change": 405.0,
+      "change_pct": 9.9,
+      "concepts": [
+        "IC設計",
+        "半導體",
+        "AI晶片",
+        "ASIC"
+      ],
+      "rank": 3
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "close": "597.00",
+      "volume": 45296,
+      "amount": 247.40671744,
+      "change": 33.0,
+      "change_pct": 5.85,
+      "concepts": [
+        "PCB",
+        "電路板",
+        "ABF載板"
+      ],
+      "rank": 4
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "close": "6605.00",
+      "volume": 3657,
+      "amount": 222.40693035,
+      "change": 600.0,
+      "change_pct": 9.99,
+      "concepts": [
+        "IC設計",
+        "半導體",
+        "AI晶片"
+      ],
+      "rank": 5
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "close": "3775.00",
+      "volume": 6028,
+      "amount": 212.7244291,
+      "change": 225.0,
+      "change_pct": 6.34,
+      "concepts": [
+        "PCB材料",
+        "覆銅板CCL",
+        "AI伺服器"
+      ],
+      "rank": 6
+    },
+    {
+      "code": "1303",
+      "name": "南亞",
+      "close": "196.00",
+      "volume": 115602,
+      "amount": 211.10861502,
+      "change": 9.5,
+      "change_pct": 5.09,
+      "concepts": [
+        "石化",
+        "塑化"
+      ],
+      "rank": 7
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "close": "406.00",
+      "volume": 55605,
+      "amount": 209.26852879,
+      "change": 17.0,
+      "change_pct": 4.37,
+      "concepts": [
+        "PCB",
+        "電路板",
+        "ABF載板"
+      ],
+      "rank": 8
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "close": "971.00",
+      "volume": 20965,
+      "amount": 194.29909591,
+      "change": 52.0,
+      "change_pct": 5.66,
+      "concepts": [
+        "電源管理",
+        "AI伺服器",
+        "散熱",
+        "電動車"
+      ],
+      "rank": 9
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "close": "300.00",
+      "volume": 66238,
+      "amount": 187.37319972,
+      "change": 21.5,
+      "change_pct": 7.72,
+      "concepts": [
+        "半導體",
+        "記憶體",
+        "DRAM",
+        "HBM"
+      ],
+      "rank": 10
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "close": "336.50",
+      "volume": 45111,
+      "amount": 143.56372339,
+      "change": 6.5,
+      "change_pct": 1.97,
+      "concepts": [
+        "被動元件",
+        "IC設計"
+      ],
+      "rank": 11
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "close": "5005.00",
+      "volume": 2729,
+      "amount": 131.1939577,
+      "change": 205.0,
+      "change_pct": 4.27,
+      "concepts": [
+        "導線架",
+        "AI晶片散熱",
+        "半導體"
+      ],
+      "rank": 12
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
+      "close": "492.00",
+      "volume": 27293,
+      "amount": 129.84376626,
+      "change": 9.5,
+      "change_pct": 1.97,
+      "concepts": [
+        "半導體",
+        "封裝測試",
+        "先進封裝",
+        "CoWoS"
+      ],
+      "rank": 13
+    },
+    {
+      "code": "2345",
+      "name": "智邦",
+      "close": "1700.00",
+      "volume": 6903,
+      "amount": 111.77371135,
+      "change": 115.0,
+      "change_pct": 7.26,
+      "concepts": [
+        "網通設備",
+        "AI資料中心交換器",
+        "乙太網路"
+      ],
+      "rank": 14
+    },
+    {
+      "code": "7765",
+      "name": "中華資安",
+      "close": "461.00",
+      "volume": 22360,
+      "amount": 107.87513194,
+      "change": 3.0,
+      "change_pct": 0.66,
+      "concepts": [
+        "其他"
+      ],
+      "rank": 15
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "close": "653.00",
+      "volume": 17612,
+      "amount": 107.48754772,
+      "change": 30.0,
+      "change_pct": 4.82,
+      "concepts": [
+        "PCB",
+        "電路板"
+      ],
+      "rank": 16
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "close": "212.00",
+      "volume": 51137,
+      "amount": 105.98915604,
+      "change": 6.0,
+      "change_pct": 2.91,
+      "concepts": [
+        "EMS代工",
+        "AI伺服器",
+        "電動車",
+        "鴻海生態系"
+      ],
+      "rank": 17
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "close": "174.00",
+      "volume": 63267,
+      "amount": 103.89082857,
+      "change": 7.0,
+      "change_pct": 4.19,
+      "concepts": [
+        "PCB",
+        "電路板",
+        "AI伺服器",
+        "ABF載板"
+      ],
+      "rank": 18
+    },
+    {
+      "code": "2891",
+      "name": "中信金",
+      "close": "54.60",
+      "volume": 192581,
+      "amount": 103.15603525,
+      "change": 0.7,
+      "change_pct": 1.3,
+      "concepts": [
+        "金融",
+        "銀行"
+      ],
+      "rank": 19
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "close": "53.30",
+      "volume": 194987,
+      "amount": 101.43392635,
+      "change": 0.8,
+      "change_pct": 1.52,
+      "concepts": [
+        "玻璃",
+        "太陽能玻璃",
+        "中概內需"
+      ],
+      "rank": 20
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "close": "2360.00",
+      "volume": 4571,
+      "amount": 101.10434845,
+      "change": 155.0,
+      "change_pct": 7.03,
+      "concepts": [
+        "散熱模組",
+        "AI伺服器散熱",
+        "液冷"
+      ],
+      "rank": 21
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "close": "1505.00",
+      "volume": 6525,
+      "amount": 94.17654345,
+      "change": 135.0,
+      "change_pct": 9.85,
+      "concepts": [
+        "雲端伺服器",
+        "AI伺服器",
+        "ODM"
+      ],
+      "rank": 22
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "close": "102.50",
+      "volume": 89971,
+      "amount": 86.91187029,
+      "change": 9.0,
+      "change_pct": 9.63,
+      "concepts": [
+        "半導體",
+        "記憶體",
+        "DRAM"
+      ],
+      "rank": 23
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "close": "284.50",
+      "volume": 31401,
+      "amount": 82.67751877,
+      "change": 15.0,
+      "change_pct": 5.57,
+      "concepts": [
+        "連接器",
+        "AI伺服器",
+        "PCB"
+      ],
+      "rank": 24
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "close": "82.60",
+      "volume": 98730,
+      "amount": 78.12001667,
+      "change": 2.9,
+      "change_pct": 3.64,
+      "concepts": [
+        "半導體",
+        "晶圓代工"
+      ],
+      "rank": 25
+    },
+    {
+      "code": "6285",
+      "name": "啟碁",
+      "close": "232.50",
+      "volume": 33215,
+      "amount": 71.58263166,
+      "change": 21.0,
+      "change_pct": 9.93,
+      "concepts": [
+        "其他"
+      ],
+      "rank": 26
+    },
+    {
+      "code": "3008",
+      "name": "大立光",
+      "close": "4050.00",
+      "volume": 1792,
+      "amount": 70.1444436,
+      "change": 175.0,
+      "change_pct": 4.52,
+      "concepts": [
+        "光學鏡頭",
+        "車用鏡頭"
+      ],
+      "rank": 27
+    },
+    {
+      "code": "3231",
+      "name": "緯創",
+      "close": "143.00",
+      "volume": 48686,
+      "amount": 66.90605043,
+      "change": 2.0,
+      "change_pct": 1.42,
+      "concepts": [
+        "EMS代工",
+        "鴻海生態系"
+      ],
+      "rank": 28
+    },
+    {
+      "code": "2468",
+      "name": "華經",
+      "close": "70.70",
+      "volume": 81812,
+      "amount": 60.96351194,
+      "change": 2.3,
+      "change_pct": 3.36,
+      "concepts": [
+        "其他"
+      ],
+      "rank": 29
+    },
+    {
+      "code": "3715",
+      "name": "定穎投控",
+      "close": "159.50",
+      "volume": 39977,
+      "amount": 59.66532477,
+      "change": 11.5,
+      "change_pct": 7.77,
+      "concepts": [
+        "其他"
+      ],
+      "rank": 30
+    }
+  ]
+}
